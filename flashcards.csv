@@ -1,0 +1,64 @@
+Care este definiția termenului „cercetare” conform suportului de curs?,"O studiere minuțioasă, efectuată sistematic, în scopul dobândirii de noi cunoștințe științifice sau tehnologice."
+Ce reprezintă „metodologia” în contextul unei științe?,Totalitatea metodelor de cercetare folosite într-o anumită știință.
+Definiți termenul „etică” în contextul cercetării.,Un ansamblu de norme în raport cu care un grup uman își reglează comportamentul pentru a deosebi ce este legitim și acceptabil în realizarea scopurilor.
+"În Republica Moldova, cum se numește ciclul I al învățământului superior?",Ciclul I se numește licență.
+Ce titlu este necesar pentru a avea acces la studiile de ciclul III (doctorat)?,Titlul de master (absolvirea ciclului II).
+"Ce drept important acordă titlul de master unui profesionist, spre deosebire de un licențiat?","Acordă dreptul de a pune semnătura pe un proiect sau document, permițându-i să fie manager sau șef de echipă."
+"Care este paradoxul des întâlnit în tezele de master, conform autorului cursului?",Paradoxul constă în faptul că adesea din teză lipsește formularea clară a problemei de cercetare.
+Ce trebuie să conțină o teză pentru a demonstra noutatea sa științifică?,"Rezultatul descris în teză trebuie să conțină ceva nou, demonstrat printr-o analiză a stadiului actual al cunoașterii în domeniu."
+"Care este un obiectiv tipic al unei cercetări în domeniul IT, menționat în curs?",Proiectarea și elaborarea unui sistem informațional sau al unui subsistem al acestuia.
+"Principiul reducționismului formulat de William Ockham, cunoscut ca „Lama lui Ockham”, afirmă că entitățile nu trebuie multiplicate dincolo de _____.",necesar
+Ce permite aplicarea principiului „Lama lui Ockham” unui cercetător?,"Permite limitarea volumului cercetării la o mărime rezonabilă, concentrându-se doar pe întrebările esențiale."
+Ce este o „recenzie” sau un „aviz” în contextul documentelor științifice?,Este un document secundar care presupune expunerea concisă a conținutului unei lucrări și aprecierea critică a acestuia.
+Care sunt cele două funcții majore ale unei recenzii?,Funcția informațională și funcția apreciativă.
+Ce este o „adnotare” a unei lucrări științifice?,"Este o descriere scurtă și generalizatoare a unei lucrări (carte, teză, articol) care indică ce noutăți conține."
+Care este funcția de bază a adnotării?,Funcția de bază este de a informa potențialul cititor despre conținutul lucrării pentru a-l ajuta să decidă dacă merită citită integral.
+Ce este un ISBN (International Standard Book Number)?,Este un număr unic format din treisprezece cifre care identifică o ediție specifică a unei cărți publicate de un anumit editor.
+Ce este un ISSN (International Standard Serial Number)?,"Este un număr unic format din opt cifre care identifică o publicație serială (revistă, buletin, anuar)."
+"Conform eticii cercetării, ce trebuie să facă un autor atunci când utilizează rezultatele altor cercetători?",Trebuie să facă o trimitere (citare) la publicațiile autorilor respectivi.
+Care este regula fundamentală privind lista bibliografică într-o teză?,În textul tezei trebuie să se regăsească referințe sau trimiteri la absolut toate sursele menționate în lista bibliografică.
+Ce sunt directoarele de căutare (search directories) și cum sunt create preponderent?,"Sunt baze de date ierarhice cu adrese de resurse web, create în mare parte manual de către editori calificați."
+Ce sunt motoarele de căutare (search engines) și cum funcționează?,"Sunt servere care folosesc programe automate (roboți, spidere) pentru a accesa și indexa conținutul paginilor web într-o bază de date uriașă."
+Ce înseamnă „relevanța” în contextul rezultatelor unei căutări online?,Relevanța este potrivirea rezultatelor căutării cu interogarea formulată de utilizator.
+Metoda de cercetare care constă în descompunerea unui obiect sau fenomen în părți componente pentru a le studia individual se numește _____.,analiză
+"Metoda opusă analizei, care constă în reunirea elementelor într-un întreg pentru a-i evidenția trăsăturile generale, se numește _____.",sinteză
+Ce reprezintă inducția ca metodă de cercetare?,Este o formă de raționament care pornește de la cazuri particulare pentru a ajunge la o concluzie generală.
+Ce reprezintă deducția ca metodă de cercetare?,Este o formă de raționament care pornește de la o premisă generală pentru a ajunge la o concluzie particulară.
+Ce este „modelarea” ca metodă de cunoaștere științifică?,Este o metodă bazată pe înlocuirea obiectului studiat cu un analog (model) care conține trăsăturile esențiale ale originalului.
+Ce este „abstragerea” în cercetarea științifică?,"Este un proces mental de izolare a proprietăților esențiale ale unui obiect sau fenomen, ignorându-le pe cele neesențiale."
+"Metoda ipotetică se bazează pe un _____ științific, care necesită verificare experimentală și teoretică pentru a deveni o teorie.",raționament
+"Metoda axiomatică folosește _____ ca puncte de plecare, acestea fiind cunoștințe deja demonstrate și acceptate.",axiome
+Ce este modelarea de simulare (prin programe)?,Este tipul de modelare în care modelul logico-matematic al obiectului este un algoritm implementat ca un pachet de programe pentru calculator.
+"O proprietate esențială a unui model este _____, ceea ce înseamnă că modelul descrie cu succes sistemul real.",adecvarea
+"Care este definiția generică a noțiunii de „metodă” în știință, conform lui Rene Descartes?","Un ansamblu de reguli sigure și ușoare care, urmate cu exactitate, duc la cunoașterea adevărată fără a lua falsul drept adevărat."
+Care sunt cele trei reguli de bază recomandate de Descartes pentru aplicarea unei metode?,1. A începe de la simplu și evident; 2. A obține afirmații complexe prin deducție; 3. A păstra continuitatea lanțului de judecăți.
+Concept: Eveniment sigur (în teoria probabilităților),"Definiție: Un eveniment care, la realizarea unei probe, se va produce în mod cert. Se notează cu U."
+Concept: Eveniment imposibil (în teoria probabilităților),"Definiție: Un eveniment care, în rezultatul probei, nu se poate produce. Se notează cu ∅."
+Concept: Eveniment aleator (în teoria probabilităților),"Definiție: Un eveniment care, în rezultatul probei, poate să se producă sau poate să nu se producă."
+Care sunt cei trei indicatori ai tendinței centrale în statistică?,"Media aritmetică (M), Mediana (Me) și Moda."
+Cum se definește Mediana (Me) într-un șir de date?,Este valoarea care se află la mijlocul unui șir de date ordonat.
+Ce reprezintă Moda într-un set de date statistice?,Este valoarea care apare cel mai frecvent în setul de date.
+Ce indică o corelogramă care are forma unei elipse cu semiaxa mare formând un unghi ascuțit cu axa OX?,Indică existența unei legături directe între cele două mărimi analizate.
+Ce indică o corelogramă care are forma unui cerc?,Indică faptul că nu există o legătură între mărimi sau legătura este extrem de slabă.
+Care este primul pas în proiectarea și executarea unei cercetări?,Definirea temei de cercetare.
+Ce trebuie să conțină compartimentul „Introducere” al unei teze de master?,"Trebuie să conțină actualitatea temei, problema cercetării, scopul, obiectivele, metodologia, noutatea științifică și valoarea aplicativă."
+Ce este „problema cercetării”?,"Este o formulare care conține o contradicție între reprezentările existente și noile fapte, necesitând o explicație teoretică."
+Ce reprezintă „scopul cercetării”?,"Reprezintă rezultatul final, ideal, pe care autorul intenționează să-l obțină în urma cercetării."
+Ce sunt „obiectivele cercetării”?,"Sunt pașii concreți, sarcinile specifice care trebuie realizate pentru a atinge scopul cercetării."
+Ce înseamnă noutatea și originalitatea științifică a unei lucrări?,"Reprezintă contribuția nouă, originală, adusă de autor la soluționarea problemei, care nu a mai fost prezentată anterior."
+Ce descrie „valoarea teoretică” a unei cercetări?,"Descrie contribuția cercetării la dezvoltarea teoriei în domeniul respectiv, prin noi concepte, modele sau clarificări."
+Ce descrie „valoarea aplicativă” a cercetării?,"Descrie posibilitatea de a utiliza rezultatele (tehnologii, algoritmi, metode) în practică pentru a rezolva probleme concrete."
+Definiți termenul „plagiat” conform materialului de curs.,"Reprezintă însușirea ideilor, metodelor, rezultatelor sau textelor altei persoane, prezentându-le drept creație proprie."
+În ce constă „pluralul modestiei” sau „pluralul autorului” în stilul științific?,"Este o convenție stilistică prin care autorul folosește persoana I plural („noi considerăm”, „am demonstrat”) în loc de persoana I singular."
+Ce regulă se aplică figurilor și tabelelor într-o lucrare științifică?,Nicio figură sau tabel nu trebuie să apară în text înainte de a se face o referire explicită la ea.
+Cum se recomandă numerotarea figurilor și tabelelor într-o lucrare structurată pe capitole?,"Se recomandă numerotarea cu două cifre separate de punct (ex: Fig. 2.1), unde prima cifră este numărul capitolului, iar a doua este numărul de ordine."
+Cum trebuie redate în text cuvintele și expresiile străine (de obicei latine)?,"Acestea se culeg cu caractere italice și, de regulă, nu se traduc."
+Ce semnifică expresia latină „conditio sine qua non”?,"Înseamnă „condiție fără de care nu se poate”, adică o condiție esențială."
+Ce semnifică expresia latină „a priori”?,"Înseamnă „din ceea ce este anterior”, adică un raționament bazat pe cunoștințe preexistente, independent de experiență."
+Ce semnifică expresia latină „grosso modo”?,"Înseamnă „în mare” sau „în linii mari”, aproximativ."
+Ce este un pleonasm și de ce trebuie evitat în stilul științific?,Este exprimarea unei idei folosind mai multe cuvinte decât este necesar (ex: „a coborî jos”); trebuie evitat pentru a asigura concizia și precizia.
+"Structura unei teze de master include, de obicei, introducere, _____ capitole, concluzii generale, bibliografie și anexe.",patru
+Ce document semnează masterandul la sfârșitul tezei pentru a-și asuma originalitatea lucrării?,O „Declarație privind asumarea răspunderii”.
+Când se utilizează timpul trecut al verbelor în redactarea științifică?,Se utilizează pentru tot ceea ce exprimă experiența personală a autorului în cadrul cercetării (ex: „am realizat un experiment”).
+Când se utilizează timpul prezent al verbelor în redactarea științifică?,Se utilizează pentru noțiuni bine stabilite și unanim acceptate (ex: „legea afirmă că...”).
+Ce este o publicație serială?,"Este o publicație care apare în părți succesive, de obicei la intervale regulate și pe o perioadă nedeterminată (ex: revistă, anuar)."
